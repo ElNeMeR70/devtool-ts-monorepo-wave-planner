@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-monorepo-wave-planner",
+  "version": "1.0.0",
+  "description": "Topological DAG Task Wave Planner for Monorepos",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-monorepo-wave-planner": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-monorepo-wave-planner"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
